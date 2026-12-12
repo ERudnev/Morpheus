@@ -109,6 +109,28 @@ namespace IFS {
       not core structure.
   }
 
+  kernel_atom_redundancy: @Statement(~0.2) {
+    Core:
+      Hypothesis: the necessity of retaining an explicit knowledge atom in the
+      structural kernel decreases as that atom becomes inferable from the
+      corpus generated or accompanied by the kernel, independently of the
+      atom itself.
+      In the idealized case of an initially empty corpus, this necessity is
+      maximal (1); under complete inferability from the corpus, it tends to
+      zero, making the explicit kernel atom a candidate for removal.
+      This limit assumes access to the relevant corpus. An agent operating
+      on a fragment may no longer be able to infer the removed atom.
+      Inferability, its measurement, and the proposed inverse dependence
+      remain open questions; this hypothesis is not a removal rule.
+    Reason:
+      Reflection on Seed as a kernel intended to dissolve into a developing
+      project suggested that rules can become redundant as their meaning is
+      absorbed by the corpus. Coding style provides an example: established
+      code may embody a style sufficiently to make its explicit description
+      unnecessary, yet partial context can remove the evidence needed to
+      recover that style.
+  }
+
   intent_neutrality_check: @Statement(~0.7) {
     Core:
       A statement or methodological statement is intent-neutral if its meaning
